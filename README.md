@@ -2,7 +2,7 @@
 
 An end-to-end vector search pipeline that extracts text from multi-page PDFs, chunks the text with configurable overlap, generates dense semantic embeddings using raw library SDKs, stores vectors in a persistent vector database, and serves semantically similar chunks over a high-performance HTTP API without LLM or conversational layers.
 
-Built for the **Nestack Technical Assessment**.
+
 
 ---
 
@@ -405,15 +405,4 @@ Nestack Technologies/
   - `results.json` (3 diverse queries with semantic relevance scores)
   - `test_pipeline.py` (Automated end-to-end verification)
 
-### Evaluation Submission Instructions:
 
-1. Create a **private** GitHub repository named:
-   `{yourName}_Nestack_Submission` (e.g. `roy_Nestack_Submission`)
-2. Add the following evaluation contributors:
-   - `bishal@nestack.com`
-   - `sannidhya@nestack.com`
-   - `sanjay@nestack.com`
-3. Prepare the submission package:
-   - A ZIP archive of the complete codebase
-   - The live deployment link (e.g., Render, Railway, or VPS)
-   - Ensure the repository remains **PRIVATE** (*Public repositories are disqualified*).
